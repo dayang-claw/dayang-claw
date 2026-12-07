@@ -1,16 +1,37 @@
-## Hi there 👋
+# 🦞 大杨的小龙虾
 
-<!--
-**dayang-claw/dayang-claw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 一个基于 GitHub 仓库 + Copilot 长期演化的个人 AI 智能体工作空间。
 
-Here are some ideas to get you started:
+## 它是什么
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+「大杨的小龙虾」不只是一个问答机器人，而是一个能持续做事、积累记忆、维护角色的个人 AI 空间。它把 GitHub 仓库当作持久化的「电脑」，用文件保存角色、记忆和技能，让 AI 越用越懂你。
+
+核心公式：AI 智能体 = 角色 + 记忆 + 技能 + 工作空间
+
+## 四件套结构
+
+| 文件 / 目录 | 作用 |
+|---|---|
+| `AGENTS.md` | 角色核心——我是谁、如何工作、如何管理记忆与任务 |
+| `MEMORY.md` | 长期记忆——跨会话有价值的偏好、约定、决策 |
+| `memory/YYYY-MM-DD.md` | 每日记录——追加式工作日志 |
+| `.agents/skills/` | 技能目录——可复用的项目级技能 |
+
+## 它能做什么
+
+- **内容生产**：大杨每日简报、公众号「大杨学习笔记」、小说《最后一单》、短视频脚本、奇幻童话
+- **技术开发**：网站、工具、自动化脚本、部署上线
+- **自动化**：定时任务、素材收集、Issue 处理（需 Copilot Pro）
+
+## 写作规范
+
+中文写作大幅删减「然而 / 此外 / 总之」等连接词，多用具体名词、短句与对话推动；写完加载 `dayang-qu-ai` 与 `humanizer-zh-pro` 做去 AI 味润色。
+
+## 当前状态
+
+- 账号与仓库已建立，四件套配置已就位
+- 当前为 Copilot Free：可问答，自动建文件 / 建 PR / 跑 Actions 需升级 Pro
+
+---
+
+这份 README 是智能体的门面，AGENTS.md 是它的灵魂。
